@@ -1,0 +1,8 @@
+GalaxyGameHub/
+│
+├── index.html
+├── style.css
+├── script.js
+│
+└── images/
+    └── logo.png   ← placeholder (real logo generated once you log in)
